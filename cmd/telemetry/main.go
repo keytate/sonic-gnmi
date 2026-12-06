@@ -527,7 +527,7 @@ func startGNMIServer(telemetryCfg *TelemetryConfig, cfg *gnmi.Config, serverCont
 				Certificates:             []tls.Certificate{certificate},
 				MinVersion:               tls.VersionTLS12,
 				SessionTicketsDisabled:   true,
-				CurvePreferences:         []tls.CurveID{tls.CurveP521, tls.CurveP384, tls.CurveP256},
+				CurvePreferences:         []tls.CurveID{tls.SecP256r1MLKEM768, tls.CurveP521, tls.CurveP384, tls.CurveP256},
 				PreferServerCipherSuites: true,
 				CipherSuites: []uint16{
 					tls.TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384,
